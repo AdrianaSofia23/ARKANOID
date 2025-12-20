@@ -1,9 +1,7 @@
 # Arkanoid – Assembly x86 (8086)
 
 ## Descripción
-Proyecto académico que consiste en el desarrollo de un videojuego tipo Arkanoid utilizando Assembly x86 (8086). El objetivo principal fue comprender la programación de bajo nivel 
-y el funcionamiento interno del CPU mediante la manipulación directa de registros, memoria e interrupciones.
-
+Proyecto académico que consiste en el desarrollo de un videojuego tipo Arkanoid utilizando Assembly x86 (8086). 
 ## Características
 - Programación en Assembly x86 (8086)
 - Manejo directo de registros y memoria
