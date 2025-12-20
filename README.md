@@ -11,8 +11,8 @@ Proyecto académico que consiste en el desarrollo de un videojuego tipo Arkanoid
 
 ## Tecnologías utilizadas
 - Assembly x86 (8086)
-- Emulador / entorno compatible con 8086
-- Git y GitHub para control de versiones
+- Emulador / entorno compatible con 8086 (DOSBOX)
+
 
 ## Objetivo del proyecto
 Fortalecer el entendimiento de la arquitectura del CPU, la lógica de programación a bajo nivel y el funcionamiento interno de los sistemas computacionales.
